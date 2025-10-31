@@ -1,0 +1,30 @@
+.empty-state {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.empty-state p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.empty-state img {
+  animation: searchIconRotate 8s linear infinite;
+}
+
+@keyframes searchIconRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

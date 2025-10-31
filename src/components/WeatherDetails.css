@@ -1,0 +1,52 @@
+footer {
+  background-color: var(--color-bg-dark);
+  backdrop-filter: blur(16px);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+}
+
+footer p {
+  display: none;
+}
+
+tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+tr {
+  display: flex;
+  justify-content: space-between;
+}
+
+.weather__category {
+  color: var(--color-secondary);
+}
+
+.value {
+  text-align: end;
+}
+
+@media screen and (min-width: 769px) {
+  footer {
+    width: max(280px, 30vw);
+    padding: 4rem 2rem;
+    justify-content: end;
+    gap: 3rem;
+  }
+
+  footer p {
+    display: block;
+    padding-top: 110px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  footer {
+    padding: 4rem 3rem;
+  }
+}
